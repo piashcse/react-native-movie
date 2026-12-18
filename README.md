@@ -1,17 +1,17 @@
 # React Native Movie 🚀
 
-[![React Native](https://img.shields.io/badge/React%20Native-v0.88.1-green.svg)](https://reactnative.dev/)
+[![React Native](https://img.shields.io/badge/React%20Native-v0.89.1-green.svg)](https://reactnative.dev/)
 [![React](https://img.shields.io/badge/React-19.3.1-61DAFB?logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-6.0.3-3178C6?logo=typescript)](https://www.typescriptlang.org/)
 [![Redux](https://img.shields.io/badge/Redux-5.0.1-764ABC?logo=redux)](https://redux.js.org/)
-[![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-v2.15.0-00BFFF?logo=redux)](https://redux-toolkit.js.org/)
+[![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-v2.16.0-00BFFF?logo=redux)](https://redux-toolkit.js.org/)
 [![Zustand](https://img.shields.io/badge/Zustand-v5.1.0-FF0099?logo=react)](https://github.com/pmndrs/zustand)
 ![badge-Android](https://img.shields.io/badge/Platform-Android-brightgreen)
 ![badge-iOS](https://img.shields.io/badge/Platform-iOS-lightgray)
 [![GitHub license](https://img.shields.io/badge/license-Apache%20License%202.0-blue.svg?style=flat)](https://www.apache.org/licenses/LICENSE-2.0)
 <a href="https://github.com/piashcse"><img alt="License" src="https://img.shields.io/static/v1?label=GitHub&message=piashcse&color=C51162"/></a>
 
-React Native Movie App 🎬 - A cross-platform React Native app for exploring [The Movie DB](https://www.themoviedb.org) using RTK Query and Redux Toolkit for optimized state and API management. Built with **React Native 0.88**, **React 19**, and the **New Architecture** enabled.<br>
+React Native Movie App 🎬 - A cross-platform React Native app for exploring [The Movie DB](https://www.themoviedb.org) using RTK Query and Redux Toolkit for optimized state and API management. Built with **React Native 0.89**, **React 19**, and the **New Architecture** enabled.<br>
 
 <p align="center">
   <img width="30%" height="50%" src="https://github.com/piashcse/react-native-movie/blob/main/screenshots/1730741954753_100.PNG" />
@@ -146,7 +146,7 @@ src/
 
 ## Built With 🛠
 
-- [React Native 0.88](https://reactnative.dev/) - React Native brings React's declarative UI framework to iOS and Android. This project uses the New Architecture with TurboModules and Fabric.
+- [React Native 0.89](https://reactnative.dev/) - React Native brings React's declarative UI framework to iOS and Android. This project uses the New Architecture with TurboModules and Fabric.
 - [React 19](https://react.dev/) - The library for web and native user interfaces.
 - [TypeScript 6](https://www.typescriptlang.org/) - Strongly typed JavaScript for safer, more maintainable code.
 - [RTK Query](https://redux-toolkit.js.org/rtk-query/overview) - RTK Query is a powerful data fetching and caching tool. It is designed to simplify common cases for loading data in a web application, eliminating the need to hand-write data fetching & caching logic yourself.
@@ -162,7 +162,7 @@ src/
 
 ## Requirements
 
-- [Node.js](https://nodejs.org/) **>= 22.11.0** (required by React Native 0.88)
+- [Node.js](https://nodejs.org/) **>= 22.13.0** (required by React Native 0.89)
 - npm **>= 10**
 - [CocoaPods](https://cocoapods.org/) for iOS
 - [Xcode](https://developer.apple.com/xcode/) 16+ for iOS
@@ -249,12 +249,12 @@ npm run start:clean
 
 Then rebuild the app (`npm run ios` or `npm run android`).
 
-## React Native 0.88 Notes
+## React Native 0.89 Notes
 
 - New Architecture is enabled (`newArchEnabled=true`).
 - iOS uses the `SceneDelegate` lifecycle and requires `pod install` after dependency changes.
-- Android uses **compileSdk/buildTools 37**, **Kotlin 2.2.0**, and **Gradle 9.4.1**.
-- A minimum of **Node.js 22.11.0** is required.
+- Android uses **compileSdk/targetSdk/buildTools 37**, **NDK 28.2.13676358**, **Kotlin 2.3.21**, and **Gradle 9.4.1**.
+- A minimum of **Node.js 22.13.0** is required.
 
 ## 👨 Developed By
 
